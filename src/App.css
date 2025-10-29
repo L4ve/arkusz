@@ -1,0 +1,7 @@
+body{
+  padding: 20px;  
+}
+#rodzaj, #tytul {
+  margin-bottom: 10px;
+  width: 1000px;
+}
